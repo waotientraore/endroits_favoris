@@ -27,7 +27,7 @@ Flutter avancé : Caméra, Riverpod v2 (NotifierProvider), Géolocalisation Goog
 ## Niveau 1 – Présentation générale
 ## Aperçu de l'application
 
-![Accueil](screenshots/accueil.png)
+![local](screenshots/accueil.png)
 ![Interface](screenshots/interface.png)
 ![Interface2](screenshots/interface_rempli.png)
 
