@@ -23,9 +23,12 @@ Flutter avancé : Caméra, Riverpod v2 (NotifierProvider), Géolocalisation Goog
 9. [Limites connues et choix techniques](#limites-connues-et-choix-techniques)
 10. [Améliorations possibles](#améliorations-possibles)
 
----
 
 ## Niveau 1 – Présentation générale
+## Aperçu de l'application
+
+![Accueil](screenshots/accueil.png)
+![Détail](screenshots/interface.png)
 
 ### Objectif
 
@@ -403,18 +406,3 @@ Tests non effectués : exécution sur émulateur ou téléphone Android.
 | **Facturation Google Maps** | Un compte de facturation lié au projet est nécessaire pour afficher les cartes. |
 
 ---
-
-## Améliorations possibles
-
-- **Persistance locale** avec SQLite (package `sqflite`) ou `shared_preferences`, pour conserver les endroits après fermeture (recommandation du sujet). Sur le web, une base compatible comme `drift` ou `hive` serait plus adaptée.
-- **Suppression** d'un endroit par balayage (`Dismissible`) en utilisant la méthode `supprimerEndroit` déjà écrite dans le provider.
-- **Adresse lisible sur Android** avec `geocoding` et un import conditionnel.
-- **Modification** du nom ou de la photo d'un endroit existant.
-- **Recherche** d'un endroit par son nom dans la liste.
-- **Mode sombre** en définissant un thème sombre dans `main.dart`.
-
----
-
-## Rendu
-
-Livrable : archive **ZIP** du projet (sans les dossiers `build/` et `.dart_tool/`, et avec la clé API retirée).
